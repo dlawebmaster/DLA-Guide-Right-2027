@@ -1052,3 +1052,44 @@ tbody tr:last-child td { border-bottom: 0; }
 .enroll__yr { font-size: .6875rem; color: var(--ink-muted); order: 3; white-space: nowrap; }
 .report__table { min-width: 0; }
 .report__table td:last-child, .report__table th:last-child { text-align: right; }
+
+/* Drop-down menus (About Us, Kappa League) */
+.nav__item { position: relative; display: flex; align-items: center; gap: .15rem; }
+.nav__item > a { white-space: nowrap; }
+.nav__item.is-current > a { color: var(--crimson); border-bottom-color: var(--crimson); }
+.nav__caret { display: inline-grid; place-items: center; width: 22px; height: 30px; padding: 0; border: 0; background: none; color: var(--ink); cursor: pointer; }
+.nav__caret::before { content: ""; width: 7px; height: 7px; border-right: 2px solid; border-bottom: 2px solid; transform: translateY(-2px) rotate(45deg); }
+.nav__caret:hover, .nav__item.is-open .nav__caret { color: var(--crimson); }
+.nav__sub { display: none; position: absolute; left: -1rem; top: 100%; z-index: 70; min-width: 220px; padding: .4rem 0; margin-top: .35rem;
+  background: var(--white); border: 1px solid var(--line-strong); border-top: 3px solid var(--crimson); border-radius: var(--r-sm); box-shadow: var(--shadow-lift); }
+.nav__sub::before { content: ""; position: absolute; left: 0; right: 0; top: -.75rem; height: .75rem; }
+.nav__item:hover .nav__sub, .nav__item.is-open .nav__sub { display: block; }
+.nav .nav__sub a { display: block; padding: .6rem 1.1rem; border: 0; font-size: .875rem; white-space: nowrap; }
+.nav .nav__sub a:hover, .nav .nav__sub a:focus-visible { background: var(--crimson-tint); color: var(--crimson); }
+.nav .nav__sub a[aria-current="page"] { color: var(--crimson); border: 0; box-shadow: inset 3px 0 0 var(--crimson); }
+.drawer__nav a.drawer__sub { padding-left: 1.5rem; font-weight: 500; font-size: .9375rem; color: var(--ink-muted); }
+.drawer__nav a.drawer__sub::before { content: "\2013"; margin-right: .5rem; color: var(--gold-deep); }
+.drawer__nav a.drawer__sub[aria-current="page"] { color: var(--crimson); }
+
+/* Chapter pages: Kappa League, Programs, Scholarships, Become a Mentor */
+.kl-apply { display: grid; gap: .6rem; margin: .5rem 0 .25rem; }
+.kl-timeline { margin-top: 1rem; }
+.kl-timeline .roster__yr { display: block; }
+.kl-goals li { color: var(--band-ink); }
+.kl-goals li::before { color: var(--white); }
+.phase .list-check { margin-top: .25rem; }
+.sch-open { display: inline-block; background: #FFF7E0; border: 1px solid #E8D28A; border-left: 4px solid var(--gold); border-radius: var(--r-sm); padding: .7rem 1rem; margin: 0; color: #4A3B08; }
+.card .sch__amt { font-family: var(--font-head); font-size: 2rem; font-weight: 700; color: var(--crimson); line-height: 1; margin: 0; }
+.card .sch__due { margin-top: auto; font-size: .8125rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); }
+
+/* Header fit with drop-downs */
+@media (min-width: 1240px) {
+  .masthead__inner { column-gap: .75rem; }
+  .nav { gap: .7rem; }
+  .nav__caret { width: 16px; }
+}
+@media (min-width: 1240px) and (max-width: 1399px) {
+  .brand__logo { height: 36px; }
+  .nav { gap: .55rem; }
+  .nav > a, .nav__item > a { font-size: .75rem; }
+}
