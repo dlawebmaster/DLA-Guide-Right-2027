@@ -92,11 +92,7 @@ def header(page):
 <header class="masthead">
   <div class="shell masthead__inner">
     <a class="brand" href="index.html">
-      <img class="brand__mark" src="assets/img/guide-right-emblem-320.png" width="298" height="320" alt="" decoding="async">
-      <span class="brand__text">
-        <span class="brand__name">{SITE_NAME}</span>
-        <span class="brand__sub">{SITE_SUB}</span>
-      </span>
+      <img class="brand__logo" src="assets/img/dla-guide-right-logotype.png" width="1569" height="260" alt="Guide Right Program, Denton-Lewisville (TX) Alumni Chapter, Kappa Alpha Psi Fraternity, Inc." decoding="async">
     </a>
 
     <nav class="nav" aria-label="Primary">{nav_links}</nav>
@@ -137,13 +133,9 @@ FOOTER = """
   <div class="shell">
     <div class="footer__grid">
       <div>
-        <a class="brand" href="index.html">
-          <img class="brand__mark brand__mark--footer" src="assets/img/guide-right-emblem-320.png" width="298" height="320" alt="" loading="lazy" decoding="async">
-          <span class="brand__text">
-            <span class="brand__name">National Guide Right Commission</span>
-            <span class="brand__sub">Kappa Alpha Psi Fraternity, Inc.</span>
-          </span>
-        </a>
+        <a class="brand brand--plate" href="index.html">
+      <img class="brand__logo" src="assets/img/dla-guide-right-logotype.png" width="1569" height="260" alt="Guide Right Program, Denton-Lewisville (TX) Alumni Chapter, Kappa Alpha Psi Fraternity, Inc." loading="lazy" decoding="async">
+    </a>
         <p style="margin-top:1rem;max-width:34ch;color:var(--band-muted);font-size:.875rem;">
           Guide Right is the community service and youth mentorship program of Kappa Alpha Psi Fraternity, Inc.
           The Kappa Youth Leadership and Development League, known as Kappa League, is its flagship initiative for young men in grades 6 through 12.

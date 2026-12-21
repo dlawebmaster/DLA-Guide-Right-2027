@@ -1025,3 +1025,30 @@ tbody tr:last-child td { border-bottom: 0; }
 /* Seven menu items: tighter spacing keeps the buttons on the same row */
 @media (min-width: 1240px) { .nav { gap: .8rem; } .nav a { font-size: .8125rem; } .masthead__actions { gap: .5rem; } .masthead__actions .btn { padding-inline: .85rem; font-size: .8125rem; } }
 @media (min-width: 1240px) and (max-width: 1399px) { .nav { gap: .7rem; } .nav a { font-size: .78rem; } .masthead__actions { gap: .45rem; } .masthead__actions .btn { padding-inline: .7rem; font-size: .78rem; } }
+
+/* Denton-Lewisville Guide Right logotype in the header and footer */
+.brand__logo { display: block; height: 50px; width: auto; max-width: 100%; }
+@media (min-width: 1240px) and (max-width: 1399px) { .brand__logo { height: 42px; } }
+@media (max-width: 560px) {
+  .masthead .brand { flex: 1 1 0; min-width: 0; }
+  .masthead .brand__logo { height: auto; width: 100%; max-width: 340px; }
+  .masthead .hamburger { flex: 0 0 auto; }
+}
+/* Crimson lettering needs a white ground on the crimson footer */
+.footer .brand--plate { display: inline-flex; max-width: 100%; background: var(--white); padding: .75rem .9rem; border-radius: var(--r-sm); }
+.footer .brand--plate .brand__logo { height: auto; width: 300px; }
+
+/* Impact report (News & Impact page) */
+.report { display: grid; gap: 2rem; align-items: center; margin-top: 1.5rem; }
+@media (min-width: 820px) { .report { grid-template-columns: 260px 1fr; gap: 3rem; } }
+.report__cover { display: block; max-width: 260px; border: 1px solid var(--line); border-top: 4px solid var(--crimson); border-radius: var(--r-sm); box-shadow: var(--shadow-lift); overflow: hidden; }
+.report__cover img { width: 100%; height: auto; }
+.impact__group { margin: 2.5rem 0 0; font-family: var(--font-body); font-size: .8125rem; letter-spacing: .1em; text-transform: uppercase; color: var(--crimson); }
+.impact__group + .impact { margin-top: .85rem; }
+.enroll { list-style: none; margin: .5rem 0 .75rem; padding: 0; display: grid; grid-template-columns: repeat(8, 1fr); gap: .4rem; align-items: end; height: 190px; }
+.enroll li { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; gap: .25rem; }
+.enroll__bar { width: 100%; max-width: 34px; background: var(--crimson); border-top: 3px solid var(--gold); border-radius: 2px 2px 0 0; min-height: 4px; order: 2; }
+.enroll__val { font-size: .8125rem; font-weight: 700; color: var(--ink); order: 1; }
+.enroll__yr { font-size: .6875rem; color: var(--ink-muted); order: 3; white-space: nowrap; }
+.report__table { min-width: 0; }
+.report__table td:last-child, .report__table th:last-child { text-align: right; }
