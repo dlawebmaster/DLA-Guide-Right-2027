@@ -19,6 +19,7 @@ NAV = [
     ("about.html", "About Us"),
     ("history.html", "History"),
     ("kappa-league.html", "Kappa League"),
+    ("tools-resources.html", "Tools &amp; Resources"),
     ("seven-phases.html", "7 Phases"),
     ("kamp-kappa.html", "Kamp Kappa &amp; STEM"),
     ("news.html", "News &amp; Impact"),

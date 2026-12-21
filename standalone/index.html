@@ -1702,6 +1702,10 @@ tbody tr:last-child td { border-bottom: 0; }
   text-decoration: none;
 }
 
+
+/* Seven menu items: tighter spacing keeps the buttons on the same row */
+@media (min-width: 1240px) { .nav { gap: .8rem; } .nav a { font-size: .8125rem; } .masthead__actions { gap: .5rem; } .masthead__actions .btn { padding-inline: .85rem; font-size: .8125rem; } }
+@media (min-width: 1240px) and (max-width: 1399px) { .nav { gap: .7rem; } .nav a { font-size: .78rem; } .masthead__actions { gap: .45rem; } .masthead__actions .btn { padding-inline: .7rem; font-size: .78rem; } }
 </style>
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
@@ -1730,7 +1734,7 @@ tbody tr:last-child td { border-bottom: 0; }
       </span>
     </a>
 
-    <nav class="nav" aria-label="Primary"><a href="about.html">About Us</a><a href="history.html">History</a><a href="kappa-league.html">Kappa League</a><a href="seven-phases.html">7 Phases</a><a href="kamp-kappa.html">Kamp Kappa &amp; STEM</a><a href="news.html">News &amp; Impact</a></nav>
+    <nav class="nav" aria-label="Primary"><a href="about.html">About Us</a><a href="history.html">History</a><a href="kappa-league.html">Kappa League</a><a href="tools-resources.html">Tools &amp; Resources</a><a href="seven-phases.html">7 Phases</a><a href="kamp-kappa.html">Kamp Kappa &amp; STEM</a><a href="news.html">News &amp; Impact</a></nav>
 
     <div class="masthead__actions">
       <a class="btn btn--primary" href="locator.html">Find Kappa League</a>
@@ -1751,7 +1755,7 @@ tbody tr:last-child td { border-bottom: 0; }
       <span class="kicker">Menu</span>
       <button class="drawer__close" type="button" data-drawer-close aria-label="Close menu">&times;</button>
     </div>
-    <nav class="drawer__nav" aria-label="Mobile"><a href="about.html">About Us</a><a href="history.html">History</a><a href="kappa-league.html">Kappa League</a><a href="seven-phases.html">7 Phases</a><a href="kamp-kappa.html">Kamp Kappa &amp; STEM</a><a href="news.html">News &amp; Impact</a><a href="parents.html">For Parents &amp; Students</a><a href="chapters.html">Chapter Officer Resources</a><a href="locator.html">Find a Kappa League</a><a href="donate.html">Support the Commission</a><a href="ngr_portal.html">Chapter Portal</a></nav>
+    <nav class="drawer__nav" aria-label="Mobile"><a href="about.html">About Us</a><a href="history.html">History</a><a href="kappa-league.html">Kappa League</a><a href="tools-resources.html">Tools &amp; Resources</a><a href="seven-phases.html">7 Phases</a><a href="kamp-kappa.html">Kamp Kappa &amp; STEM</a><a href="news.html">News &amp; Impact</a><a href="parents.html">For Parents &amp; Students</a><a href="chapters.html">Chapter Officer Resources</a><a href="locator.html">Find a Kappa League</a><a href="donate.html">Support the Commission</a><a href="ngr_portal.html">Chapter Portal</a></nav>
     <div class="drawer__actions">
       <a class="btn btn--primary btn--block" href="locator.html">Find Kappa League</a>
       <a class="btn btn--gold btn--block" href="donate.html">Donate</a>
@@ -2297,7 +2301,7 @@ tbody tr:last-child td { border-bottom: 0; }
       <div>
         <h3>Programs</h3>
         <ul>
-          <li><a href="kappa-league.html">Kappa League</a></li>
+          <li><a href="kappa-league.html">Kappa League</a><a href="tools-resources.html">Tools &amp; Resources</a></li>
           <li><a href="seven-phases.html">The 7 Phases</a></li>
           <li><a href="kamp-kappa.html">Kamp Kappa &amp; STEM</a></li>
           <li><a href="locator.html">Find a Program</a></li>

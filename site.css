@@ -1032,3 +1032,7 @@ tbody tr:last-child td { border-bottom: 0; }
   border-top: 1px solid var(--line);
 }
 .list-hint strong { color: var(--ink); }
+
+/* Seven menu items: tighter spacing keeps the buttons on the same row */
+@media (min-width: 1240px) { .nav { gap: .8rem; } .nav a { font-size: .8125rem; } .masthead__actions { gap: .5rem; } .masthead__actions .btn { padding-inline: .85rem; font-size: .8125rem; } }
+@media (min-width: 1240px) and (max-width: 1399px) { .nav { gap: .7rem; } .nav a { font-size: .78rem; } .masthead__actions { gap: .45rem; } .masthead__actions .btn { padding-inline: .7rem; font-size: .78rem; } }
